@@ -10,7 +10,7 @@
 
 :globe_with_meridians: Portfolio: [Visit Website](https://junaidahmad1601.github.io/My-Portfolio/)
 
-:computer: GitHub: [junaidahmad1601](https://github.com/junaidahmad1601)
+:computer: GitHub: [junaidahmad1601](https://junaid.axilon.app/)
 
 :envelope: Email: junaidahmad1601@gmail.com
 
