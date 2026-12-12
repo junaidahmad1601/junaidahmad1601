@@ -1,16 +1,19 @@
-## Hi there 👋
+Hey there! :wave:
 
-<!--
-**junaidahmad1601/junaidahmad1601** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer | Shopify Developer | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+- :computer: Building with "HTML", "CSS", "JavaScript" & "Python"
+- :shopping_bags: Developing Shopify & WordPress websites
+- :rocket: Exploring SaaS development and digital products
+- :bar_chart: Interested in AI, Machine Learning & Data Science
+- :mag: Always learning, experimenting & building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+:globe_with_meridians: Portfolio: "Visit Website" (https://junaidahmad1601.github.io/My-Portfolio/)
+
+:computer: GitHub: "junaidahmad1601" (https://github.com/junaidahmad1601)
+
+:e_mail: Email: junaidahmad1601@gmail.com
+
+---
+
+Building, learning & evolving. :rocket:
