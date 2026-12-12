@@ -8,11 +8,11 @@
 - :bar_chart: Interested in AI, Machine Learning & Data Science
 - :mag: Always learning, experimenting & building.
 
-:globe_with_meridians: Portfolio: "[Visit Website]" (https://junaidahmad1601.github.io/My-Portfolio/)
+:globe_with_meridians: Portfolio: [Visit Website](https://junaidahmad1601.github.io/My-Portfolio/)
 
-:computer: GitHub: "[junaidahmad1601]" (https://github.com/junaidahmad1601)
+:computer: GitHub: [junaidahmad1601](https://github.com/junaidahmad1601)
 
-:e_mail: Email: junaidahmad1601@gmail.com
+:envelope: Email: junaidahmad1601@gmail.com
 
 ---
 
