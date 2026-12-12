@@ -3,7 +3,7 @@
 **Frontend Developer | Shopify Developer | Aspiring Data Scientist**
 
 - :computer: Building with "HTML", "CSS", "JavaScript" & "Python"
-- :shopping_bags: Developing Shopify & WordPress websites
+- :handbag: Developing Shopify & WordPress websites
 - :rocket: Exploring SaaS development and digital products
 - :bar_chart: Interested in AI, Machine Learning & Data Science
 - :mag: Always learning, experimenting & building.
